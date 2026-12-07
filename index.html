@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WiFi Chat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bubbles"></div>
+
+<div id="join">
+  <h2>WiFi Chat</h2>
+  <input id="nm" placeholder="Your name">
+  <div id="err"></div>
+  <button onclick="go()">Join</button>
+</div>
+
+<div id="chat">
+  <div id="bar">
+    <span>WiFi Chat</span>
+    <button onclick="togglePanel()">Style</button>
+  </div>
+  <div id="panel">
+    <label>Background
+      <select id="cTheme">
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+        <option value="blue">Blue liquid</option>
+        <option value="purple">Purple liquid</option>
+        <option value="white">White liquid</option>
+        <option value="forest">Forest</option>
+      </select>
+    </label>
+    <label>Font
+      <select id="cFont">
+        <option value="baskerville">Baskerville</option>
+        <option value="microsoft">Microsoft</option>
+        <option value="algerian">Algerian</option>
+        <option value="scovia">Scovia</option>
+      </select>
+    </label>
+    <label>Text size
+      <div class="row">
+        <button onclick="sz(-2)">A-</button>
+        <span id="szv"></span>
+        <button onclick="sz(2)">A+</button>
+      </div>
+    </label>
+  </div>
+  <div id="m"></div>
+  <div id="f">
+    <input id="t" placeholder="Type a message">
+    <button onclick="s()">Send</button>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
